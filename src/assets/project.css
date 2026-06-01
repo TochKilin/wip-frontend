@@ -1,0 +1,407 @@
+/* ===================================== 
+    Company Name: OTres Technology
+    Project Name: Wip.co
+    Develop Date: 17/03/2026
+    Develop By: Kilin
+    Project Type: css main file
+   =====================================*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+ 
+.search-btn:hover{
+  background-color: #199b49ea;
+}
+
+.bd-none{
+  border-top: none;
+}
+
+.post:not(.h-hover):hover{
+    background-color: #ffffff65;
+}
+
+.bd-b-none{
+  border-bottom: none;
+  
+}
+
+.operator-item{
+  padding-bottom: 10px;
+}
+
+.operator-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.operator-item code {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #222;
+  
+}
+
+.operator-item p {
+  font-size: 15px;
+  color: #444;
+  margin: 0;
+  margin-top: 4px;
+}
+
+.logo-bottom-hover img{
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+}
+
+.profile-wrapper {
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+/* ===================================== 
+    projet filter
+   =====================================*/
+.project-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+
+}
+ 
+.project-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 14px 16px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  border-radius: 6px;
+  border: 2px solid transparent;
+    margin: 0;
+}
+
+.project-item:hover { 
+  border: 2px solid #000;
+}
+
+.project-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.project-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+}
+
+.project-desc {
+  font-size: 20px;
+  font-weight: 300;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.project-item hr {
+  border: none;
+  border-top: 1px solid #00000015;
+  width: calc(100% + 90px);
+  margin: 6px -12px;
+}
+
+.project-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+.name-profile {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.project-item img{
+  width: 48px;
+  height: 48px;
+  border-radius: 4px;
+}
+
+.project-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+  margin-left: 16px;
+}
+
+.project-icon.text {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.bg-cream  { background: #f5f0e8; }
+.bg-peach  { background: #fdf0e0; }
+.bg-green  { background: #edf5e8; }
+.bg-pink   { background: #fce8e8; }
+.bg-white  { background: #fff;}
+.bg-blue   { background: #e8eef8; }
+.bg-blue2  { background: #e8f0fb; }
+.bg-mint   { background: #e8f5f0; }
+.c-1{
+  background:#6b8e5a;
+}
+
+.c-2{
+  background:#5a6e8e;
+}
+
+.c-3{
+  background:#2d7dd2;
+}
+
+.c-4{
+  background:#2d7dd2;
+}
+.c-5{
+  background:#c0392b;
+}
+.c-6{
+  background:#1a6b8a;
+}
+.c-7{
+  background:#e2c000;
+}
+.c-8{
+  background:#5a6e8e;
+}
+.c-9{
+  background:#5a6e8e;
+}
+.c-10{
+  background:#5a6e8e;
+}
+
+.l-1{
+  color:#7b2fa8;
+}
+
+.l-2{
+  color:#1a6b8a;
+}
+
+.l-3{
+  color:#2d8a6e;
+}
+
+.mobile-bottom-nav {
+  display: none;
+}
+
+/* ========================================
+  big mobile
+===========================================*/
+@media (max-width: 900px) {
+.sidebar-left {
+  width: 55px;
+}
+
+.sidebar-left li {
+  padding: 8px 8px;
+}
+
+.container {
+  margin-left: 70px;
+}
+
+.sidebar-right {
+  width: 210px;
+}
+
+.card{
+  width: 210px;
+}
+
+.left-right {
+  padding: 0;
+  width: 100%;
+}
+
+.feed {
+  width: 100%;
+  max-width: 100%;
+  border-left: none;
+  border-right: none;
+}
+
+
+}
+ 
+/* ========================================
+  big mobile
+===========================================*/
+@media (max-width: 800px) {
+.sidebar-left {
+  width: 70px;
+}
+
+.sidebar-left li {
+  padding: 8px 8px;
+}
+
+.container {
+  margin-left: 70px;
+}
+
+.sidebar-right {
+  display: none;
+}
+
+.left-right {
+  padding: 0;
+  width: 100%;
+}
+
+.feed {
+  width: 100%;
+  max-width: 100%;
+  border-left: none;
+  border-right: none;
+}
+
+
+}
+ 
+
+/* ========================================
+  big mobile
+===========================================*/
+@media (max-width: 768px) {
+.sidebar-left {
+  width: 70px;
+}
+
+.sidebar-left li {
+  padding: 8px 8px;
+}
+
+.container {
+  margin-left: 70px;
+}
+
+.sidebar-right {
+  display: none;
+}
+
+.left-right {
+  padding: 0;
+  width: 100%;
+}
+
+.feed {
+  width: 100%;
+  max-width: 100%;
+  border-left: none;
+  border-right: none;
+}
+
+
+}
+ 
+
+/* ========================================
+  small mobile
+===========================================*/
+@media (max-width: 590px) {
+.sidebar-left {
+  display: none !important;
+  width: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  visibility: hidden !important;
+}
+
+.sidebar-right {
+  display: none !important;
+}
+
+.container {
+  margin-left: 0 !important;
+}
+
+.left-right {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.feed {
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  border-top: 1.5px solid rgba(255, 255, 255, 0.125);
+}
+.mobile-bottom-nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background-color: #fff; 
+  border-top: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.08);
+  z-index: 1000;
+  padding: 0 8px;
+  padding-bottom: env(safe-area-inset-bottom); 
+  }
+
+.mobile-bottom-nav .nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  padding: 8px 4px;
+  transition: opacity 0.2s;
+}
+
+.mobile-bottom-nav .nav-item:hover,
+.mobile-bottom-nav .nav-item.active {
+  opacity: 1;
+}
+
+.mobile-bottom-nav .nav-item img {
+  width: 25px;
+  height: 25px;
+}
+}
